@@ -1,5 +1,11 @@
 # SuperCollider RFCs
 
+> In the [dev meeting 2025-04-06](https://github.com/supercollider/supercollider/wiki/Development-meetings:-minutes#rfcs) it was decided to phase out the RFC procedure in favor of using issues, PRs, dev meetings and [the forum](https://scsynth.org) to organize bigger changes.
+>
+> Please do not create any new RFCs anymore.
+>
+> This repo will remain open until all open RFCs has been closed.
+
 RFC (Request for Comment) is a way for SuperCollider contributors to propose, design, and discuss new features and changes in project direction in a focused environment.
 
 RFCs start as pull requests here: https://github.com/supercollider/rfcs/pulls
